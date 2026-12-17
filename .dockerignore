@@ -1,0 +1,4 @@
+.venv
+.dockervenv
+.git
+__pycache__
