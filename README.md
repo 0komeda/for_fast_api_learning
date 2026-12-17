@@ -19,3 +19,5 @@ poetry run uvicorn api.main:app --reload
 ```
 
 テスト: `poetry run pytest`
+
+技術選定の理由と変更の経緯は [docs/tech-selection.md](docs/tech-selection.md) を参照。
